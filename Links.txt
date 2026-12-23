@@ -1,0 +1,8 @@
+Dataset (Kaggle):
+https://www.kaggle.com/datasets/crowdflower/twitter-airline-sentiment
+
+Deployed application (Streamlit):
+[add link after deploying]
+
+GitHub repository:
+[add link after uploading]
